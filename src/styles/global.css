@@ -10,7 +10,7 @@
 }
 
 ::selection {
-    background-color: var(--dew);
+    background-color: var(--sky);
 }
 
 @media (prefers-reduced-motion: no-preference) {
