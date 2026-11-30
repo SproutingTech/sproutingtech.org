@@ -7,7 +7,7 @@ description: Information about Sprouting Tech scholarships.
 # Scholarships
 The Sprouting Tech Scholarship is a scholarship program available to high school students with a strong interest in STEM. 
 
-This scholarship is intended for students working on exciting STEM projects but face financial difficulties in continuing their project ideas. As a Sprouting Tech Scholar, you will receive funding that can go towards 
+This scholarship is intended for students working on exciting STEM projects but face financial difficulties in continuing their project ideas. As a Sprouting Tech Scholar, you will receive funding that can go towards your project.
 
 ## Eligibility
 Eligibility criteria will be available on December 1st, 2026.
