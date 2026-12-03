@@ -29,7 +29,7 @@ Teams where we're especially looking for help on are:
 
 If you have any interest in helping out, please reach out to us at board@sproutingtech.org with the following information and we'll get back to you as soon as we can! Even if you don't fit into one of the teams above, still reach out.
 - Your name
-- A bit of background about you
+- Your background (1-2 sentences)
 - What parts of the organization you'd be interested in helping out
 - How much time you're looking to commit (whether that's more regular, or just seasonally)
 - Any questions you have for us!
