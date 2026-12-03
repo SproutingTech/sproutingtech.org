@@ -18,7 +18,7 @@ We are a non profit organization focused on improving STEM education in Texas fo
 
 ## Join us
 
-Interested in working with us? We're an all volunteer organization, and we're always looking for people more people to help out!
+Interested in working with us? We're an all volunteer organization, and we're always looking for more people to help out!
 
 Teams where we're especially looking for help on are:
 - Legal and finance
