@@ -27,7 +27,7 @@ Teams where we're especially looking for help on are:
 - People (recruiting)
 - Fundraising
 
-If you have any interest in helping out, please reach out to us at board@sproutingtech.org with the following information and we'll get back to you as soon as we can! Even if you don't fit into one of the teams above, still reach out.
+If you have any interest in helping out, please reach out to us at people@sproutingtech.org with the following information and we'll get back to you as soon as we can! Even if you don't fit into one of the teams above, still reach out.
 - Your name
 - Your background (1-2 sentences)
 - What parts of the organization you'd be interested in helping out
