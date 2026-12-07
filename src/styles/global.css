@@ -47,6 +47,11 @@ a {
     margin-top: 0;
 }
 
+ul,
+ol {
+    margin-top: 0;
+}
+
 p {
     text-wrap: pretty;
 }
@@ -58,6 +63,7 @@ h4,
 h5,
 h6 {
     text-wrap: balance;
+    margin-bottom: 0;
 }
 
 /* Our custom styles */
