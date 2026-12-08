@@ -1,4 +1,5 @@
 {
+    "name": "sproutingtech-org",
     "assets": {
         "directory": "./dist"
     },
