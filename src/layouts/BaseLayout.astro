@@ -2,7 +2,6 @@
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import "../styles/global.css";
-import "../styles/BaseLayout.css";
 import { ClientRouter } from "astro:transitions";
 
 const { title, description, frontmatter } = Astro.props;
@@ -19,7 +18,7 @@ const { title, description, frontmatter } = Astro.props;
         <title>{(title ?? frontmatter.title) + " | Sprouting Tech Foundation"}</title>
         <meta name="description" content={description ?? "Sprouting Tech Foundation"} />
         <!-- Disable iOS automatic phone-number detection for EIN -->
-        <meta name="format-detection" content="telephone=no">
+        <meta name="format-detection" content="telephone=no" />
 
         <!-- SEO -->
         <meta property="og:title" content={title ?? frontmatter.title} />
@@ -33,16 +32,11 @@ const { title, description, frontmatter } = Astro.props;
     </head>
 
     <body>
-        <div id="everything" class="centered-constrained">
-            <Header />
-            <div class="centered-constrained cover-and-surround">
-                <main>
-                    <slot />
-                </main>
-                <hr />
-                <Footer />
-            </div>
-        </div>
+        <Header />
+        <main>
+            <slot />
+        </main>
+        <Footer />
     </body>
 </html>
 
@@ -54,3 +48,20 @@ const { title, description, frontmatter } = Astro.props;
             ?.setAttribute("data-astro-rerun", "");
     });
 </script>
+
+<style>
+    html {
+        scrollbar-gutter: stable;
+    }
+
+    body {
+        margin: 0;
+        font-size: large;
+        color: var(--wood);
+        line-height: 1.5;
+    }
+
+    main {
+        padding: 2rem;
+    }
+</style>

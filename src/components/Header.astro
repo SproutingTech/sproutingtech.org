@@ -1,8 +1,11 @@
 ---
 const activeClass = (href: string) => "cover-and-surround " + (Astro.url.pathname === href ? "active" : "");
+import { Image } from "astro:assets";
+import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
 ---
 
 <header>
+    <Image src={primaryLogo} alt="Sprouting Tech Foundation primary logo" width={223} />
     <nav>
         <button id="menu-toggle" aria-label="Toggle navigation menu">
             ☰
@@ -18,7 +21,7 @@ const activeClass = (href: string) => "cover-and-surround " + (Astro.url.pathnam
                 About
             </a>
             <a href="/give" class={activeClass("/give")}>
-                Give
+                Donate
             </a>
         </div>
     </nav>
@@ -42,10 +45,23 @@ const activeClass = (href: string) => "cover-and-surround " + (Astro.url.pathnam
 </script>
 
 <style>
+    header {
+        padding: 2rem 5rem;
+        display: flex;
+        justify-content: space-between;
+        background-color: var(--dew);
+        align-items: center;
+    }
+
     nav {
         display: flex;
         justify-content: space-between;
         align-items: start;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: var(--wood);
     }
 
     .active {

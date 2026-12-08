@@ -79,15 +79,6 @@ h6 {
     --blossom: #FCCDDA;
 }
 
-img {
-    display: block;
-    margin: 0 auto;
-    max-width: 100%;
-    height: auto;
-    margin-bottom: 1rem;
-    position: relative;
-}
-
 .cover-and-surround {
     padding: 1rem;
 }

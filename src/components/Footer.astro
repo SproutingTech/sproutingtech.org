@@ -1,4 +1,130 @@
+---
+import { Image } from "astro:assets";
+import horizontalLogoMark from "../images/logo/sproutingTech_horizontalLogomark.png";
+import facebookIcon from "../images/social-icons/facebook.svg";
+import instagramIcon from "../images/social-icons/instagram.svg";
+import twitterIcon from "../images/social-icons/twitter.svg";
+import linkedinIcon from "../images/social-icons/linkedin.svg";
+---
+
 <footer>
-<p>© 2026 Sprouting Tech Foundation</p>
-<p>EIN: 43-2588928</p>
+    <nav>
+        <ul>
+            <li>
+                <a href="/">Home</a>
+            </li>
+            <li>
+                <a href="/about">About</a>
+            </li>
+            <li>
+                <a href="/contact">Contact Us</a>
+            </li>
+            <li>
+                <a href="/scholarships">Scholarships</a>
+            </li>
+            <li>
+                <a href="/donate">Donate</a>
+            </li>
+            <li>
+                <a href="/faq">FAQ</a>
+            </li>
+        </ul>
+    </nav>
+    <Image src={horizontalLogoMark} alt="Sprouting Tech Foundation horizontal logomark" width="350" />
+    <p id="info-text">
+        Sprouting Tech Foundation is a 501(c)(3) nonprofit organization. EIN: 43-2588928. All donations are tax
+        deductible to the fullest extent allowed by the law.
+    </p>
+    <div id="stuff">
+        <div id="contact-info">
+            <p>3571 Far West Blvd #128, Austin, TX 78731</p>
+            <p>
+                <a href="mailto:hello@sproutingtech.org">hello@sproutingtech.org</a>
+            </p>
+            <p>(###) ###-####</p>
+        </div>
+        <div id="social-icons">
+            <img src={facebookIcon.src} alt="Facebook" />
+            <img src={instagramIcon.src} alt="Instagram" />
+            <img src={twitterIcon.src} alt="Twitter" />
+            <img src={linkedinIcon.src} alt="LinkedIn" />
+        </div>
+    </div>
+    <div id="footer-bottom">
+        <p>© 2026 Sprouting Tech Foundation</p>
+        <div>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms of Use</a>
+        </div>
+    </div>
 </footer>
+
+<style>
+    footer {
+        background-color: var(--forest);
+        color: #fff;
+        padding: 5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        font-weight: 300;
+    }
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    nav a {
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    img {
+        display: block;
+        margin: 0 auto;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    #info-text {
+        text-align: center;
+    }
+
+    #stuff {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #contact-info p {
+        margin: 0;
+    }
+
+    #social-icons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    #footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        color: var(--dew);
+        opacity: 0.6;
+    }
+
+    #footer-bottom a {
+        color: var(--dew);
+        margin-left: 2rem;
+    }
+</style>
