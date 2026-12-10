@@ -44,10 +44,18 @@ import linkedinIcon from "../images/social-icons/linkedin.svg";
             <p>(###) ###-####</p>
         </div>
         <div id="social-icons">
-            <img src={facebookIcon.src} alt="Facebook" />
-            <img src={instagramIcon.src} alt="Instagram" />
-            <img src={twitterIcon.src} alt="Twitter" />
-            <img src={linkedinIcon.src} alt="LinkedIn" />
+            <a href="https://www.facebook.com/sproutingtechfoundation">
+                <img src={facebookIcon.src} alt="Facebook" />
+            </a>
+            <a href="https://www.instagram.com/sproutingtech">
+                <img src={instagramIcon.src} alt="Instagram" />
+            </a>
+            <a href="https://twitter.com/sproutingtech">
+                <img src={twitterIcon.src} alt="Twitter" />
+            </a>
+            <a href="https://www.linkedin.com/company/sproutingtech">
+                <img src={linkedinIcon.src} alt="LinkedIn" />
+            </a>
         </div>
     </div>
     <div id="footer-bottom">
@@ -114,6 +122,11 @@ import linkedinIcon from "../images/social-icons/linkedin.svg";
         display: flex;
         gap: 1rem;
         justify-content: center;
+    }
+
+    #social-icons a:hover {
+        /* HACK: https://stackoverflow.com/a/52041765 */
+        filter: brightness(0) saturate(100%) invert(97%) sepia(96%) saturate(1297%) hue-rotate(168deg) brightness(92%) contrast(110%);
     }
 
     #footer-bottom {
