@@ -118,6 +118,7 @@ sub {
 
 h1 {
     font-size: 64px;
+    line-height: 1.2;
 }
 
 h2 {
@@ -131,9 +132,11 @@ p {
 .button-link {
     background-color: var(--forest);
     color: var(--sunshine);
-    padding: 15px 20px;
+    padding: 10px 20px;
     text-decoration: none;
-    border-radius: 10px;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: 400;
     display: inline-block;
-    margin: 10px;
+    margin: 28px;
 }

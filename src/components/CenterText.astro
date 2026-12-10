@@ -1,0 +1,32 @@
+---
+interface Props {
+    header1?: string;
+    header2?: string;
+    header3?: string;
+    description?: string;
+    ctaText?: string;
+    ctaDestination?: string;
+}
+
+const { header1, header2, header3, description, ctaText, ctaDestination } = Astro.props;
+---
+
+<div>
+    {header1 && <h1>{header1}</h1>}
+    {header2 && <h2>{header2}</h2>}
+    {header3 && <h3>{header3}</h3>}
+    {description && <p>{description}</p>}
+    {ctaText && ctaDestination && (
+        <a href={ctaDestination} class="button-link">
+            {ctaText}
+        </a>
+    )}
+</div>
+
+<style>
+    p {
+        margin-top: 10;
+        margin-bottom: 0;
+        text-wrap: balance;
+    }
+</style>
