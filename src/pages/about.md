@@ -13,8 +13,14 @@ We are a non profit organization focused on improving STEM education in Texas fo
 - Jeongwoo Choi
 - Adam Nguyen
 - Jayine Nguyen
-- Sai Kurelli
 - Daniel Ting
+
+### Officers
+- Tiffany Kao
+- Esther Peng
+- David Li
+- Daniel Parks
+- Pranoy Dutta
 
 ## Join us
 
