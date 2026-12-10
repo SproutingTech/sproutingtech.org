@@ -1,11 +1,13 @@
 ---
 const activeClass = (href: string) => "cover-and-surround " + (Astro.url.pathname === href ? "active" : "");
 import { Image } from "astro:assets";
-import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
+import primaryLogo from "../images/logo/sproutingTech_primaryLogo.svg";
 ---
 
 <header>
-    <Image src={primaryLogo} alt="Sprouting Tech Foundation primary logo" width={223} />
+    <a href="/" class={activeClass("/")}>
+        <Image src={primaryLogo} alt="Sprouting Tech Foundation primary logo" width={220} fit="contain" />
+    </a>
     <nav>
         <button id="menu-toggle" aria-label="Toggle navigation menu">
             ☰
@@ -14,13 +16,16 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
             <a href="/" class={activeClass("/")}>
                 Home
             </a>
-            <a href="/scholarships" class={activeClass("/scholarships")}>
-                Scholarships
-            </a>
             <a href="/about" class={activeClass("/about")}>
                 About
             </a>
-            <a href="/give" class={activeClass("/give")}>
+            <a href="/contact" class={activeClass("/contact")}>
+                Contact Us
+            </a>
+            <a href="/scholarships" class={activeClass("/scholarships")}>
+                Scholarships
+            </a>
+            <a href="/give" class:list={["nav-btn", activeClass("/give")]}>
                 Donate
             </a>
         </div>
@@ -51,6 +56,7 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
         justify-content: space-between;
         background-color: var(--dew);
         align-items: center;
+        font-weight: 500;
     }
 
     nav {
@@ -58,10 +64,34 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
         justify-content: space-between;
         align-items: start;
     }
-
-    nav a {
+    a {
         text-decoration: none;
         color: var(--wood);
+        padding: 0;
+    }
+
+    a:hover {
+        color: var(--forest);
+    }
+
+    #nav-container {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .nav-btn {
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        background-color: var(--sunshine);
+        color: var(--forest);
+        border-radius: 0.3rem;
+        text-decoration: none;
+    }
+
+    .nav-btn:hover {
+        background-color: var(--blossom);
+        color: var(--river);
     }
 
     .active {

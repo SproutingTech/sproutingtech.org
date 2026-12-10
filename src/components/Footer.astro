@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import horizontalLogoMark from "../images/logo/sproutingTech_horizontalLogomark.png";
+import horizontalLogoMark from "../images/logo/sproutingTech_horizontalLogomark.svg";
 import facebookIcon from "../images/social-icons/facebook.svg";
 import instagramIcon from "../images/social-icons/instagram.svg";
 import twitterIcon from "../images/social-icons/twitter.svg";
@@ -30,11 +30,7 @@ import linkedinIcon from "../images/social-icons/linkedin.svg";
             </li>
         </ul>
     </nav>
-    <Image src={horizontalLogoMark} alt="Sprouting Tech Foundation horizontal logomark" width="350" />
-    <p id="info-text">
-        Sprouting Tech Foundation is a 501(c)(3) nonprofit organization. EIN: 43-2588928. All donations are tax
-        deductible to the fullest extent allowed by the law.
-    </p>
+    <Image src={horizontalLogoMark} alt="Sprouting Tech Foundation horizontal logomark" width="300" />
     <div id="stuff">
         <div id="contact-info">
             <p>3571 Far West Blvd #128, Austin, TX 78731</p>
@@ -43,48 +39,59 @@ import linkedinIcon from "../images/social-icons/linkedin.svg";
             </p>
             <p>(###) ###-####</p>
         </div>
-        <div id="social-icons">
-            <img src={facebookIcon.src} alt="Facebook" />
-            <img src={instagramIcon.src} alt="Instagram" />
-            <img src={twitterIcon.src} alt="Twitter" />
-            <img src={linkedinIcon.src} alt="LinkedIn" />
+        <div id="misc-info">
+            <div id="social-icons">
+                <img src={facebookIcon.src} alt="Facebook" />
+                <img src={instagramIcon.src} alt="Instagram" />
+                <img src={twitterIcon.src} alt="Twitter" />
+                <img src={linkedinIcon.src} alt="LinkedIn" />
+            </div>
+            <div id="policy-terms">
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+            </div>
         </div>
     </div>
     <div id="footer-bottom">
-        <p>© 2026 Sprouting Tech Foundation</p>
-        <div>
-            <a href="/privacy">Privacy Policy</a>
-            <a href="/terms">Terms of Use</a>
-        </div>
+        <p>
+            © 2026 Sprouting Tech Foundation. A 501(c)(3) nonprofit organization | EIN: 43-2588928. Contributions are
+            tax-deductible to the extent permitted by law.
+        </p>
     </div>
 </footer>
 
 <style>
     footer {
         background-color: var(--forest);
-        color: #fff;
+        color: var(--dew);
         padding: 5rem;
         display: flex;
         flex-direction: column;
-        gap: 2rem;
+        gap: 4rem;
         font-weight: 300;
     }
 
     ul {
         list-style: none;
         display: flex;
-        gap: 1rem;
+        gap: 3rem;
         justify-content: center;
+        padding: 0;
+        margin: 0;
     }
 
     a {
-        color: #fff;
+        color: var(--dew);
         text-decoration: none;
     }
 
+    a:hover {
+        color: var(--sky);
+    }
+
     nav a {
-        font-size: 24px;
-        font-weight: 600;
+        font-size: 20px;
+        font-weight: 500;
     }
 
     img {
@@ -93,7 +100,8 @@ import linkedinIcon from "../images/social-icons/linkedin.svg";
     }
 
     p {
-        font-size: 20px;
+        font-size: 16px;
+        margin: 0;
     }
 
     #info-text {
@@ -103,28 +111,37 @@ import linkedinIcon from "../images/social-icons/linkedin.svg";
     #stuff {
         display: flex;
         justify-content: space-between;
-        align-items: center;
     }
 
     #contact-info p {
         margin: 0;
     }
 
+    #misc-info {
+        display: flex;
+        flex-direction: column;
+    }
+
     #social-icons {
         display: flex;
-        gap: 1rem;
-        justify-content: center;
+        justify-content: space-between;
+    }
+
+    #social-icons img {
+        height: 30px;
+        margin: 0;
+    }
+
+    #policy-terms {
+        display: flex;
+        margin-top: auto;
+        gap: 2rem;
+        font-size: 16px;
     }
 
     #footer-bottom {
         display: flex;
-        justify-content: space-between;
         color: var(--dew);
         opacity: 0.6;
-    }
-
-    #footer-bottom a {
-        color: var(--dew);
-        margin-left: 2rem;
     }
 </style>

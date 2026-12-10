@@ -73,7 +73,7 @@ h6 {
     --river: #035D84;
     --wood: #4F2C1D;
     --dew: #EBF0F2;
-    --leaves: #AAE583;
+    --leaf: #AAE583;
     --sunshine: #F4DD7D;
     --sky: #9EDEF5;
     --blossom: #FCCDDA;
@@ -81,14 +81,6 @@ h6 {
 
 .cover-and-surround {
     padding: 1rem;
-}
-
-a {
-    color: var(--forest);
-}
-
-a:hover {
-    text-shadow: 0 0 2px white;
 }
 
 pre {

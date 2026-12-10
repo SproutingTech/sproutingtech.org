@@ -4,8 +4,14 @@ title: About
 description: About the Sprouting Tech Foundation.
 ---
 
-# About Us
-We are a non profit organization focused on improving STEM education in Texas for K-12 students.
+# Who Are We?
+Sprouting Tech Foundation is an Austin-based 501(c)(3) nonprofit established in 2026 by a team of founders from across Texas. United by a deep commitment to our home communities, we believe that investing in young people today builds the knowledge and solutions society will rely on tomorrow.
+
+# Mission
+Empower high school students throughout Texas to pursue their passion in STEM by providing educational scholarships.
+
+# Vision
+Ensure that all students have easy access to STEM education and opportunity to explore inspiring and creative projects outside the classroom.
 
 ## Our Team
 
@@ -16,9 +22,9 @@ We are a non profit organization focused on improving STEM education in Texas fo
 - Sai Kurelli
 - Daniel Ting
 
-## Join us
+# Interested in Working With Us?
 
-Interested in working with us? We're an all volunteer organization, and we're always looking for more people to help out!
+We're an all volunteer organization, and we're always looking for more people to help out!
 
 Teams where we're especially looking for help on are:
 - Legal
@@ -33,11 +39,3 @@ If you have any interest in helping out, please reach out to us at people@sprout
 - What parts of the organization you'd be interested in helping out
 - How much time you're looking to commit (whether that's more regular, or just seasonally)
 - Any questions you have for us!
-
-## Contact Us
-- Facebook: https://www.facebook.com/sproutingtechfoundation/
-- Instagram: https://www.instagram.com/sproutingtech
-- Twitter / X: https://x.com/sproutingtech
-- LinkedIn: https://www.linkedin.com/company/sproutingtech/
-- Email: hello@sproutingtech.com 
-- Address: 3571 Far West Blvd #128, Austin, TX 78731
