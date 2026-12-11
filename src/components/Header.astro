@@ -6,7 +6,7 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.svg";
 
 <header>
     <a href="/" class={activeClass("/")}>
-        <Image src={primaryLogo} alt="Sprouting Tech Foundation primary logo" width={220} fit="contain" />
+        <Image src={primaryLogo} alt="Sprouting Tech Foundation primary logo" width={180} fit="contain" />
     </a>
     <nav>
         <button id="menu-toggle" aria-label="Toggle navigation menu">
@@ -25,7 +25,7 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.svg";
             <a href="/scholarships" class={activeClass("/scholarships")}>
                 Scholarships
             </a>
-            <a href="/give" class:list={["nav-btn", activeClass("/give")]}>
+            <a href="/give" class:list={["nav-button", activeClass("/give")]}>
                 Donate
             </a>
         </div>
@@ -51,7 +51,7 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.svg";
 
 <style>
     header {
-        padding: 2rem 5rem;
+        padding: 1.5rem 5rem;
         display: flex;
         justify-content: space-between;
         background-color: var(--dew);
@@ -82,18 +82,18 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.svg";
         gap: 2rem;
     }
 
-    .nav-btn {
+    .nav-button {
         display: inline-block;
         padding: 10px 20px;
         background-color: var(--sunshine);
+        border: 3px solid transparent;
         color: var(--forest);
         border-radius: 8px;
         text-decoration: none;
     }
 
-    .nav-btn:hover {
-        background-color: var(--blossom);
-        color: var(--river);
+    .nav-button:hover {
+        filter: brightness(95%);
     }
 
     .active {

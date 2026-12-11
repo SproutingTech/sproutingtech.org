@@ -1,0 +1,103 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CenterText from "../components/CenterText.astro";
+import Column from "../components/Column.astro";
+import missionIcon from "../images/principle-icons/mission.svg";
+import visionIcon from "../images/principle-icons/vision.svg";
+import growthIcon from "../images/principle-icons/growth.svg";
+import opportunityIcon from "../images/principle-icons/opportunity.svg";
+import communityIcon from "../images/principle-icons/community.svg";
+import curiosityIcon from "../images/principle-icons/curiosity.svg";
+---
+
+<BaseLayout title="About">
+    <CenterText
+        header1="Who Are We?"
+        description="Sprouting Tech Foundation is an Austin-based 501(c)(3) nonprofit established in 2026 by a team of founders from across Texas. United by a deep commitment to our home communities, we believe that investing in young people today builds the knowledge and solutions society will rely on tomorrow."
+    />
+    <Column>
+        <CenterText
+            image={missionIcon.src}
+            alt="Mission Icon"
+            header2="Mission"
+            description="Take action today and donate to support the next generation of scientists, technologists, engineers, and mathematicians."
+        />
+        <CenterText
+            image={visionIcon.src}
+            alt="Vision Icon"
+            header2="Vision"
+            description="Ensure that all students have easy access to STEM education and opportunity to explore inspiring and creative projects outside the classroom."
+        />
+    </Column>
+    <Column title="Values">
+        <CenterText
+            image={growthIcon.src}
+            alt="Growth Icon"
+            header3="Growth"
+            description="We contribute to the students' growth by helping them set high achieving goals and stay motivated to overcome challenges."
+        />
+        <CenterText
+            image={opportunityIcon.src}
+            alt="Opportunity Icon"
+            header3="Opportunity"
+            description="We break down barriers so students have a greater opportunity to explore STEM concepts."
+        />
+        <CenterText
+            image={communityIcon.src}
+            alt="Community Icon"
+            header3="Community"
+            description="We give back to our local communities by investing in future scientists, technologists, engineers, and mathematicians."
+        />
+        <CenterText
+            image={curiosityIcon.src}
+            alt="Curiosity Icon"
+            header3="Curiosity"
+            description="We champion the exploration process and experimentation, letting students have the freedom to learn from ambitious goals."
+        />
+    </Column>
+    <CenterText header2="Our Team" />
+    <CenterText header2="Interested in Working With Us?">
+        <pre>
+            We are an all-volunteer organization, and we're always looking for more people to help out! Teams where we're especially looking for help on are: 
+            <ul>
+                <li>Legal</li>
+                <li>Finance (Budget and reporting)</li>
+                <li>Operations</li> 
+                <li>People (Recruiting)</li>
+                <li>Fundraising</li></ul>   
+            If you have any interest in helping out, please reach out to us at <a href="mailto:people@sproutingtech.org">people@sproutingtech.org</a> with the following information and we'll get back to you as soon as we can! Even if you don't fit into one of the teams above, we still love to hear from you. 
+            <ul>
+                <li>Your name</li>
+                <li>Your background (1-2 sentences)</li>
+                <li>What parts of the organization you'd be interested in helping out</li> 
+                <li>How much time you're looking to commit (whether that's more regular, or just seasonally)</li>
+                <li>Any questions you have for us!</li></ul>
+        </pre>
+    </CenterText>
+</BaseLayout>
+
+<style>
+    pre {
+        margin: 0;
+        padding: 0;
+        margin-top: 10px;
+        text-align: left;
+        white-space: pre-line;
+        text-wrap: pretty;
+        overflow-wrap: anywhere;
+    }
+
+    ul,
+    li {
+        margin: 0;
+        padding: 0;
+    }
+
+    ul {
+        padding-left: 50px;
+    }
+
+    li {
+        line-height: 0.2;
+    }
+</style>
