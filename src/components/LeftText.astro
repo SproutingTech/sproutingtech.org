@@ -8,9 +8,20 @@ interface Props {
     longText?: string;
     ctaText?: string;
     ctaDestination?: string;
+    ctaNewTab?: boolean;
 }
 
-const { header1, header2, header3, subtitle, description, longText, ctaText, ctaDestination } = Astro.props;
+const {
+    header1,
+    header2,
+    header3,
+    subtitle,
+    description,
+    longText,
+    ctaText,
+    ctaDestination,
+    ctaNewTab = false,
+} = Astro.props;
 ---
 
 <div>
@@ -25,7 +36,7 @@ const { header1, header2, header3, subtitle, description, longText, ctaText, cta
     )}
     {longText && <pre>{longText}</pre>}
     {ctaText && ctaDestination && (
-        <a href={ctaDestination} class="button-link">
+        <a href={ctaDestination} target={ctaNewTab ? "_blank" : "_self"} class="button-link">
             {ctaText}
         </a>
     )}

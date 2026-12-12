@@ -58,20 +58,21 @@ Austin, TX 78731"
                 <a
                     style="margin-top: 10px;"
                     class="social-info"
+                    target="_blank"
                     href="https://www.facebook.com/sproutingtechfoundation"
                 >
                     <img src={facebookIcon.src} alt="Facebook" />
                     @sproutingtechfoundation
                 </a>
-                <a class="social-info" href="https://www.instagram.com/sproutingtech">
+                <a class="social-info" target="_blank" href="https://www.instagram.com/sproutingtech">
                     <img src={instagramIcon.src} alt="Instagram" />
                     @sproutingtech
                 </a>
-                <a class="social-info" href="https://twitter.com/sproutingtech">
+                <a class="social-info" target="_blank" href="https://twitter.com/sproutingtech">
                     <img src={twitterIcon.src} alt="Twitter" />
                     @sproutingtech
                 </a>
-                <a class="social-info" href="https://www.linkedin.com/company/sproutingtech">
+                <a class="social-info" target="_blank" href="https://www.linkedin.com/company/sproutingtech">
                     <img src={linkedinIcon.src} alt="LinkedIn" />
                     @sproutingtech
                 </a>
@@ -106,6 +107,12 @@ Austin, TX 78731"
         width: 35px;
         height: 35px;
         display: block;
-        filter: brightness(0) saturate(100%) invert(15%) sepia(12%) saturate(2795%) hue-rotate(333deg) contrast(87%);
+        filter: brightness(0) saturate(100%) invert(17%) sepia(49%) saturate(598%) hue-rotate(334deg) brightness(98%)
+            contrast(94%);
+    }
+
+    .social-info:hover img {
+        filter: brightness(0) saturate(100%) invert(22%) sepia(7%) saturate(7237%) hue-rotate(109deg) brightness(102%)
+            contrast(84%);
     }
 </style>

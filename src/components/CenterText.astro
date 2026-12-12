@@ -1,7 +1,4 @@
 ---
-import { Image } from "astro:assets";
-import type { ImageMetadata } from "astro";
-
 interface Props {
     image?: string;
     alt?: string;
@@ -12,9 +9,21 @@ interface Props {
     description?: string;
     ctaText?: string;
     ctaDestination?: string;
+    ctaNewTab?: boolean;
 }
 
-const { image, alt, header1, header2, header3, subtitle, description, ctaText, ctaDestination } = Astro.props;
+const {
+    image,
+    alt,
+    header1,
+    header2,
+    header3,
+    subtitle,
+    description,
+    ctaText,
+    ctaDestination,
+    ctaNewTab = false,
+} = Astro.props;
 ---
 
 <div>
@@ -29,7 +38,7 @@ const { image, alt, header1, header2, header3, subtitle, description, ctaText, c
         </p>
     )}
     {ctaText && ctaDestination && (
-        <a href={ctaDestination} class="button-link">
+        <a href={ctaDestination} target={ctaNewTab ? "_blank" : "_self"} class="button-link">
             {ctaText}
         </a>
     )}
