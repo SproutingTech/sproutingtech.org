@@ -1,0 +1,35 @@
+---
+interface Props {
+    columns?: number;
+    gap?: string;
+    title?: string;
+}
+
+const { title, columns = 2, gap = "6rem 2rem" } = Astro.props;
+---
+
+<section>
+    {title && <h2 class="title">{title}</h2>}
+    <div class={"column-grid"}>
+        <slot />
+    </div>
+</section>
+
+<style define:vars={{ columns, gap }}>
+    .title {
+        margin: 2rem;
+    }
+
+    .column-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        gap: var(--gap);
+        align-items: center;
+    }
+
+    @media (max-width: 480px) {
+        .column-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

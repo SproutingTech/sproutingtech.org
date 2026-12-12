@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CenterText from "../components/CenterText.astro";
-import Column from "../components/Column.astro";
+import EqualColumn from "../components/EqualColumn.astro";
 import missionIcon from "../images/principle-icons/mission.svg";
 import visionIcon from "../images/principle-icons/vision.svg";
 import growthIcon from "../images/principle-icons/growth.svg";
@@ -13,9 +13,9 @@ import curiosityIcon from "../images/principle-icons/curiosity.svg";
 <BaseLayout title="About">
     <CenterText
         header1="Who Are We?"
-        description="Sprouting Tech Foundation is an Austin-based 501(c)(3) nonprofit established in 2026 by a team of founders from across Texas. United by a deep commitment to our home communities, we believe that investing in young people today builds the knowledge and solutions society will rely on tomorrow."
+        subtitle="Sprouting Tech Foundation is an Austin-based 501(c)(3) nonprofit established in 2026 by a team of founders from across Texas. United by a deep commitment to our home communities, we believe that investing in young people today builds the knowledge and solutions society will rely on tomorrow."
     />
-    <Column>
+    <EqualColumn>
         <CenterText
             image={missionIcon.src}
             alt="Mission Icon"
@@ -28,8 +28,8 @@ import curiosityIcon from "../images/principle-icons/curiosity.svg";
             header2="Vision"
             description="Ensure that all students have easy access to STEM education and opportunity to explore inspiring and creative projects outside the classroom."
         />
-    </Column>
-    <Column title="Values">
+    </EqualColumn>
+    <EqualColumn title="Values">
         <CenterText
             image={growthIcon.src}
             alt="Growth Icon"
@@ -54,7 +54,7 @@ import curiosityIcon from "../images/principle-icons/curiosity.svg";
             header3="Curiosity"
             description="We champion the exploration process and experimentation, letting students have the freedom to learn from ambitious goals."
         />
-    </Column>
+    </EqualColumn>
     <CenterText header2="Our Team" />
     <CenterText header2="Interested in Working With Us?">
         <pre>
@@ -80,6 +80,7 @@ import curiosityIcon from "../images/principle-icons/curiosity.svg";
     pre {
         margin: 0;
         padding: 0;
+        font-size: 20px;
         margin-top: 10px;
         text-align: left;
         white-space: pre-line;
@@ -97,7 +98,7 @@ import curiosityIcon from "../images/principle-icons/curiosity.svg";
         padding-left: 50px;
     }
 
-    li {
+    pre li {
         line-height: 0.2;
     }
 </style>

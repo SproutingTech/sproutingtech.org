@@ -1,20 +1,33 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CenterText from "../components/CenterText.astro";
+import TwoThirdColumn from "../components/TwoThirdColumn.astro";
+import donationIcon from "../images/misc-icons/donation.svg";
 ---
 
 <BaseLayout title="Home">
     <CenterText
         header1="Empower Texas Students to Pursue Their Passion in STEM"
-        description="Are you and your team working on a STEM project? We will provide funding for you to work on your project and explore your curiosity."
+        subtitle="Are you and your team working on a STEM project? We will provide funding for you to work on your project and explore your curiosity."
         ctaText="Apply Now"
         ctaDestination="/apply"
     />
-    <CenterText
-        header2="Every Contribution Makes a Big Impact!"
-        description="Take action today and donate to support the next generation of scientists, technologists, engineers, and mathematicians."
-        ctaText="Give Now"
-        ctaDestination="/donation"
-    />
-    <CenterText header2="Have Questions? We've Got Answers!" ctaText="Visit Scholarships FAQ" ctaDestination="/faq" />
+    <TwoThirdColumn>
+        <CenterText
+            header3="Every Contribution Makes a Big Impact!"
+            description="Take action today and donate to support the next generation of scientists, technologists, engineers, and mathematicians."
+            ctaText="Give Now"
+            ctaDestination="/donation"
+        />
+        <img src={donationIcon.src} alt="Donation Icon" />
+    </TwoThirdColumn>
+    <CenterText header3="Have Questions? We've Got Answers!" ctaText="Visit Scholarships FAQ" ctaDestination="/faq" />
 </BaseLayout>
+
+<style>
+    img {
+        display: block;
+        margin: auto;
+        width: fit-content;
+    }
+</style>

@@ -8,12 +8,13 @@ interface Props {
     header1?: string;
     header2?: string;
     header3?: string;
+    subtitle?: string;
     description?: string;
     ctaText?: string;
     ctaDestination?: string;
 }
 
-const { image, alt, header1, header2, header3, description, ctaText, ctaDestination } = Astro.props;
+const { image, alt, header1, header2, header3, subtitle, description, ctaText, ctaDestination } = Astro.props;
 ---
 
 <div>
@@ -21,6 +22,7 @@ const { image, alt, header1, header2, header3, description, ctaText, ctaDestinat
     {header1 && <h1>{header1}</h1>}
     {header2 && <h2>{header2}</h2>}
     {header3 && <h3>{header3}</h3>}
+    {subtitle && <p class="subtitle">{subtitle}</p>}
     {description && (
         <p>
             <Fragment set:html={description} />
@@ -41,9 +43,14 @@ const { image, alt, header1, header2, header3, description, ctaText, ctaDestinat
         width: fit-content;
         margin-bottom: 12px;
     }
+
     p {
         margin-top: 10;
         margin-bottom: 0;
         text-wrap: balance;
+    }
+
+    .subtitle {
+        font-size: 24px;
     }
 </style>
