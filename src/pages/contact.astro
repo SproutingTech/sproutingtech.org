@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CenterText from "../components/CenterText.astro";
+import EqualColumn from "../components/EqualColumn.astro";
+import snailMailIcon from "../images/contact-icons/snailMail.svg";
+import phoneIcon from "../images/contact-icons/phone.svg";
+import emailIcon from "../images/contact-icons/email.svg";
+import socialMediaIcon from "../images/contact-icons/socialMedia.svg";
+import facebookIcon from "../images/social-icons/facebook.svg";
+import instagramIcon from "../images/social-icons/instagram.svg";
+import twitterIcon from "../images/social-icons/twitter.svg";
+import linkedinIcon from "../images/social-icons/linkedin.svg";
+---
+
+<BaseLayout title="Contact Us">
+    <CenterText
+        header1="Get In Touch"
+        subtitle="Howdy! We would love to hear from you. Feel free to reach out through any of our channels and we will get back to you as soon as we can."
+    />
+    <EqualColumn>
+        <CenterText
+            image={snailMailIcon.src}
+            alt="Snail Mail Icon"
+            header3="Snail Mail"
+            description="Sprouting Tech Foundation <br>
+3571 Far West Blvd #128, <br>
+Austin, TX 78731"
+        />
+        <CenterText
+            image={phoneIcon.src}
+            alt="Phone Icon"
+            header3="Phone Call"
+            description="Hours: Monday - Friday, 9am - 7pm (CT) <br>
+(XXX) XXX-XXXX"
+        />
+    </EqualColumn>
+    <EqualColumn>
+        <CenterText image={emailIcon.src} alt="Email Icon" header3="Electronic Mail">
+            <h4 style="margin-top: 10px;">General Inquiry</h4>
+            <p>
+                <a href="mailto:hello@sproutingtech.org">hello@sproutingtech.org</a>
+            </p>
+            <h4>Scholarship Inquiry</h4>
+            <p>
+                <a href="mailto:scholarships@sproutingtech.org">scholarships@sproutingtech.org</a>
+            </p>
+            <h4>Donation Inquiry</h4>
+            <p>
+                <a href="mailto:donations@sproutingtech.org">donations@sproutingtech.org</a>
+            </p>
+            <h4>Volunter Opportunity</h4>
+            <p>
+                <a href="mailto:people@sproutingtech.org">people@sproutingtech.org</a>
+            </p>
+        </CenterText>
+        <CenterText image={socialMediaIcon.src} alt="Social Media Icon" header3="Social Media">
+            <div class="social-row">
+                <a
+                    style="margin-top: 10px;"
+                    class="social-info"
+                    target="_blank"
+                    href="https://www.facebook.com/sproutingtechfoundation"
+                >
+                    <img src={facebookIcon.src} alt="Facebook" />
+                    @sproutingtechfoundation
+                </a>
+                <a class="social-info" target="_blank" href="https://www.instagram.com/sproutingtech">
+                    <img src={instagramIcon.src} alt="Instagram" />
+                    @sproutingtech
+                </a>
+                <a class="social-info" target="_blank" href="https://twitter.com/sproutingtech">
+                    <img src={twitterIcon.src} alt="Twitter" />
+                    @sproutingtech
+                </a>
+                <a class="social-info" target="_blank" href="https://www.linkedin.com/company/sproutingtech">
+                    <img src={linkedinIcon.src} alt="LinkedIn" />
+                    @sproutingtech
+                </a>
+            </div>
+        </CenterText>
+    </EqualColumn>
+</BaseLayout>
+
+<style>
+    a {
+        text-decoration: none;
+        font-size: 20px;
+    }
+
+    .social-row {
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+        margin-top: 10px;
+        width: fit-content;
+        gap: 35px;
+    }
+
+    .social-info {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .social-info img {
+        width: 35px;
+        height: 35px;
+        display: block;
+        filter: brightness(0) saturate(100%) invert(17%) sepia(49%) saturate(598%) hue-rotate(334deg) brightness(98%)
+            contrast(94%);
+    }
+
+    .social-info:hover img {
+        filter: brightness(0) saturate(100%) invert(22%) sepia(7%) saturate(7237%) hue-rotate(109deg) brightness(102%)
+            contrast(84%);
+    }
+</style>

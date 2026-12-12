@@ -73,7 +73,7 @@ h6 {
     --river: #035D84;
     --wood: #4F2C1D;
     --dew: #EBF0F2;
-    --leaves: #AAE583;
+    --leaf: #AAE583;
     --sunshine: #F4DD7D;
     --sky: #9EDEF5;
     --blossom: #FCCDDA;
@@ -81,14 +81,6 @@ h6 {
 
 .cover-and-surround {
     padding: 1rem;
-}
-
-a {
-    color: var(--forest);
-}
-
-a:hover {
-    text-shadow: 0 0 2px white;
 }
 
 pre {
@@ -124,24 +116,51 @@ sub {
     width: 1px;
 }
 
+a {
+    color: var(--wood);
+}
+
+a:hover {
+    color: var(--forest);
+}
+
 h1 {
     font-size: 64px;
+    line-height: 1.2;
 }
 
 h2 {
-    font-size: 36px;
+    font-size: 48px;
+}
+
+h3 {
+    font-size: 32px;
+}
+
+h4 {
+    font-size: 20px;
+    font-weight: 600;
 }
 
 p {
-    font-size: 24px;
+    font-size: 20px;
+    font-weight: 400;
 }
 
 .button-link {
     background-color: var(--forest);
+    border: 3px solid transparent;
     color: var(--sunshine);
-    padding: 15px 20px;
+    padding: 10px 20px;
     text-decoration: none;
-    border-radius: 10px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 500;
     display: inline-block;
-    margin: 10px;
+    margin: 32px;
+}
+
+.button-link:hover {
+    filter: brightness(85%);
+    color: var(--sunshine);
 }

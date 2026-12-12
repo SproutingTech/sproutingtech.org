@@ -4,7 +4,7 @@ import Footer from "../components/Footer.astro";
 import "../styles/global.css";
 import { ClientRouter } from "astro:transitions";
 
-const { title, description, frontmatter } = Astro.props;
+const { title, description, frontmatter, gap = "15rem" } = Astro.props;
 ---
 
 <html lang="en">
@@ -49,20 +49,23 @@ const { title, description, frontmatter } = Astro.props;
     });
 </script>
 
-<style>
+<style define:vars={{ gap }}>
     html {
         scrollbar-gutter: stable;
     }
 
     body {
         margin: 0;
-        font-size: large;
+        font-size: 24px;
         color: var(--wood);
         line-height: 1.5;
     }
 
     main {
-        padding: 2rem 5rem;
+        padding: 10rem 5rem;
         text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: var(--gap);
     }
 </style>
