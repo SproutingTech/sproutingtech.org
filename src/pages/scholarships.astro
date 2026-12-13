@@ -1,0 +1,70 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import LeftText from "../components/LeftText.astro";
+import CenterText from "../components/CenterText.astro";
+import EqualColumn from "../components/EqualColumn.astro";
+import TwoThirdColumn from "../components/TwoThirdColumn.astro";
+import scholarshipIcon from "../images/misc-icons/scholarship.svg";
+---
+
+<BaseLayout gap="8rem" title="Scholarships">
+    <TwoThirdColumn>
+        <LeftText
+            header1="Sprouting Tech Scholarship"
+            longText="The Sprouting Tech Scholarship is a scholarship program available to high school students with a strong interest in STEM.
+
+        This scholarship is intended for students working on exciting STEM projects but face financial difficulties in continuing their project ideas. As a Sprouting Tech Scholar, you will receive funding that can go towards your project."
+            ctaText="Apply Now"
+            ctaDestination="/apply"
+            ctaNewTab={true}
+        />
+        <img src={scholarshipIcon.src} alt="Scholarship Icon" />
+    </TwoThirdColumn>
+
+    <EqualColumn>
+        <LeftText header3="What We Need From You">
+            <ul>
+                <li>Basic personal information</li>
+                <li>Academic details</li>
+                <li>Transcript</li>
+                <li>3 short essay responses</li>
+            </ul>
+        </LeftText>
+        <LeftText header3="Eligibility">
+            <ol>
+                <li>Residing in the state of Texas.</li>
+                <li>Attending a high school in the state of Texas.</li>
+                <li>Must be 13 years or older by the application date.</li>
+            </ol>
+        </LeftText>
+    </EqualColumn>
+    <LeftText
+        header3="2026 Application Timeline"
+        description="Applications for 2026 will open on December 7th, 2026 and close on December 24th, 2026. Decisions will be made on a rolling basis. All decisions will be announced by December 31st, 2026."
+    />
+    <CenterText header3="Have Questions About The Application?" ctaText="Visit Scholarship FAQ" ctaDestination="/faq" />
+</BaseLayout>
+
+<style>
+    ul,
+    ol,
+    li {
+        font-size: 20px;
+        margin: 0;
+        padding: 0;
+    }
+
+    ul,
+    ol {
+        padding-left: 30px;
+    }
+
+    li {
+        text-align: left;
+    }
+    img {
+        display: block;
+        margin: auto;
+        width: fit-content;
+    }
+</style>

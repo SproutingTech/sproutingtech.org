@@ -19,5 +19,9 @@ export default defineConfig({
             theme: 'rose-pine-dawn',
         },
     },
+    redirects: {
+        "/apply": "https://forms.gle/CPsFVvPfLdm7pT478",
+        "/donate": "https://secure.anedot.com/sprouting-tech/donate"
+    },
     prefetch: true,
 });

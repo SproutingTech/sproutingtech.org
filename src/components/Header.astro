@@ -1,12 +1,12 @@
 ---
 const activeClass = (href: string) => "cover-and-surround " + (Astro.url.pathname === href ? "active" : "");
 import { Image } from "astro:assets";
-import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
+import primaryLogo from "../images/logo/sproutingTech_primaryLogo.svg";
 ---
 
 <header>
-    <a href="/">
-        <Image src={primaryLogo} alt="Sprouting Tech Foundation primary logo" width={223} />
+    <a href="/" class={activeClass("/")}>
+        <Image src={primaryLogo} alt="Sprouting Tech Foundation primary logo" width={180} fit="contain" />
     </a>
     <nav>
         <button id="menu-toggle" aria-label="Toggle navigation menu">
@@ -16,13 +16,16 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
             <a href="/" class={activeClass("/")}>
                 Home
             </a>
-            <a href="/scholarships" class={activeClass("/scholarships")}>
-                Scholarships
-            </a>
             <a href="/about" class={activeClass("/about")}>
                 About
             </a>
-            <a href="/give" class={activeClass("/give")}>
+            <a href="/contact" class={activeClass("/contact")}>
+                Contact Us
+            </a>
+            <a href="/scholarships" class={activeClass("/scholarships")}>
+                Scholarships
+            </a>
+            <a href="/donate" target="_blank" class:list={["nav-button", activeClass("/donate")]}>
                 Donate
             </a>
         </div>
@@ -48,11 +51,13 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
 
 <style>
     header {
-        padding: 2rem 5rem;
+        padding: 1.5rem 5rem;
         display: flex;
         justify-content: space-between;
         background-color: var(--dew);
         align-items: center;
+        font-size: 18px;
+        font-weight: 500;
     }
 
     nav {
@@ -61,9 +66,34 @@ import primaryLogo from "../images/logo/sproutingTech_primaryLogo.png";
         align-items: start;
     }
 
-    nav a {
+    a {
         text-decoration: none;
         color: var(--wood);
+        padding: 0;
+    }
+
+    a:hover {
+        color: var(--forest);
+    }
+
+    #nav-container {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .nav-button {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: var(--sunshine);
+        border: 3px solid transparent;
+        color: var(--forest);
+        border-radius: 8px;
+        text-decoration: none;
+    }
+
+    .nav-button:hover {
+        filter: brightness(95%);
     }
 
     .active {
