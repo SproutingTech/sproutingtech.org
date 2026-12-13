@@ -1,8 +1,42 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { Content as Home } from "./home.md";
 ---
 
 <BaseLayout title="Home">
-    <Home />
+    <section id="homepage">
+        <div>
+            <h1>Empower Texas Students to Pursue Their Passion in STEM.</h1>
+            <p>
+                Are you and your team working on a STEM project? We will provide funding for you to work on your project
+                and explore your curiosity.
+            </p>
+            <a href="/apply" class="button-link">
+                Apply Now
+            </a>
+        </div>
+        <div>
+            <h2>Every Contribution Makes a Big Impact!</h2>
+            <p>
+                Take action today and donate to support the next generation of scientists, technologists, engineers, and
+                mathematicians.
+            </p>
+            <a href="/donate" class="button-link">
+                Give Today
+            </a>
+        </div>
+        <div>
+            <h2>Have Questions? We've Got Answers!</h2>
+            <a href="/faq" class="button-link">
+                Visit Scholarships FAQ
+            </a>
+        </div>
+    </section>
 </BaseLayout>
+
+<style>
+    #homepage {
+        display: flex;
+        flex-direction: column;
+        gap: 15rem;
+    }
+</style>
