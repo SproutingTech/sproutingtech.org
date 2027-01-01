@@ -45,5 +45,5 @@ If you have any interest in helping out, please reach out to us at people@sprout
 - Instagram: https://www.instagram.com/sproutingtech
 - Twitter / X: https://x.com/sproutingtech
 - LinkedIn: https://www.linkedin.com/company/sproutingtech/
-- Email: hello@sproutingtech.com 
+- Email: hello@sproutingtech.org
 - Address: 3571 Far West Blvd #128, Austin, TX 78731
